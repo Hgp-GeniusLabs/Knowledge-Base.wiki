@@ -1,1 +1,1 @@
-This is the beginning process to The Hidden Genius Project knowledgebase.
+This is the beginning process to The Hidden Genius Project knowledge base.
