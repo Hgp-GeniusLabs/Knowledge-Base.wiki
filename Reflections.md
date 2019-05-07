@@ -12,16 +12,15 @@ General Questions:
 </ol>
 </p>
 <div>
-______________________________________________________________________________________________________________
+<hr>
 <h3>
 Kevin Butler [Pycon 2019]<br>
 ______________________________
 </h3>
-``<h1>dafkjsadf</h1>``
 <p><strong>What went well</strong>: We accomplished all of our goals and represented HGP well.</p>
 <p><strong>What can be improved</strong>: Checking everyone’s work before the leave for the trip next time.</p>
 <p><strong>What support</strong>: I have/had all the support I need.</p>
-______________________________________________________________________________________________________________
+<hr>
 </div>
 <div>
 <h3>
@@ -29,7 +28,7 @@ Zebreon Wallace [Pycon 2019]<br>
 __________________________________
 </h3>
 <p> Cleveland, The land. This was a very interesting trip. We had a great times, behind the scene raw footage action, and funny as moments. Like Brothers should. Got together and studied the first Day that we came out.We all knew we came on a business trip and to see us all locked in with having a great time was great. We had pizza too that cap the night off. Couple days later as a group I feel we lacked a little of confidence . We still did it and felt good after, having that lack of confidence hit us a little but some saw it before it came and where clutch . It all worked out great , I’ll change that we could of all been more confident/ speak up for the problems that we have behind the scene. Rose pedal’s in the tub though, I can’t believe that (haha). Great trip.</p>
-______________________________________________________________________________________________________________
+<hr>
 </div>
 <div>
 <h3>
@@ -46,5 +45,5 @@ __________________________________
 <strong>What support I wish I had?</strong><br>
 	What support I wish I had is honestly not that much. I feel like I had all the support I needed already. If i was stuck on a problem or needed anything they were always there to help me so I’m really thankful for that.
 </p>
-______________________________________________________________________________________________________________
+<hr>
 </div>
