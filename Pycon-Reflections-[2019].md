@@ -3,12 +3,12 @@
 <p> 
 <strong>Description:</strong>
 These are the reflections from the 2019 Python Conference (Pycon 2019).
-<br>
+<br><br>
 General Questions:
 <ol>
-<li>What went well:</li>
-<li>What can be improved: </li>
-<li>What support:</li> 
+<li>What went well?</li>
+<li>What can be improved? </li>
+<li>What support was needed?</li> 
 </ol>
 </p>
 <div>
