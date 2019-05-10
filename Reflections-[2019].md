@@ -1,4 +1,4 @@
-<h1>Genius Reflections</h1>
+<h1>Reflections</h1>
 <h2>Pycon 2019</h2>
 <p> 
 <strong>Description:</strong>
@@ -14,7 +14,7 @@ General Questions:
 <div>
 <hr>
 <h3>
-Kevin Butler [Pycon 2019]<br>
+Kevin Butler [Alumni]<br>
 ______________________________
 </h3>
 <p><strong>What went well</strong>: We accomplished all of our goals and represented HGP well.</p>
@@ -24,7 +24,7 @@ ______________________________
 </div>
 <div>
 <h3>
-Zebreon Wallace [Pycon 2019]<br>
+Zebreon Wallace [Alumni]<br>
 __________________________________
 </h3>
 <p> Cleveland, The land. This was a very interesting trip. We had a great times, behind the scene raw footage action, and funny as moments. Like Brothers should. Got together and studied the first Day that we came out.We all knew we came on a business trip and to see us all locked in with having a great time was great. We had pizza too that cap the night off. Couple days later as a group I feel we lacked a little of confidence . We still did it and felt good after, having that lack of confidence hit us a little but some saw it before it came and where clutch . It all worked out great , I’ll change that we could of all been more confident/ speak up for the problems that we have behind the scene. Rose pedal’s in the tub though, I can’t believe that (haha). Great trip.</p>
@@ -34,7 +34,7 @@ __________________________________
 <h3>
 
 
-Nyjel Todd [Pycon 2019]<br>
+Nyjel Todd [Alumni]<br>
 __________________________________
 </h3>
 <p> 
@@ -50,7 +50,7 @@ __________________________________
 <hr>
 </div>
 
-<h3> Abraham Keleta </h3> 
+<h3> Abraham Keleta [Educator]</h3> 
 
 <p>Pycon was a great learning experience. It was an opportunity to pick up on  leadership skills and an opportunity to take a peek on the newest technologies out there created specifically through the python language. 
 </p>
