@@ -48,7 +48,7 @@ __________________________________
 <hr>
 </div>
 
-<h3> Abraham Keleta [Educator]</h3> 
+<h3> Abraham Keleta [Staff]</h3> 
 
 <p>Pycon was a great learning experience. It was an opportunity to pick up on  leadership skills and an opportunity to take a peek on the newest technologies out there created specifically through the python language. 
 </p>
