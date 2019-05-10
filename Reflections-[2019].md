@@ -63,3 +63,4 @@ As a part of staff, the biggest responsibility we have is setting expectations a
 As for the technologies out there, many of the largest organizations utilize python and have demonstrated that the language is full of libraries to handle large applications of all sorts. It may be an opportunity for us to learn more about it and maybe integrate into our curriculum.  
 
 </p>
+<hr> 
