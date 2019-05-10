@@ -32,6 +32,37 @@ __________________________________
 </div>
 <div>
 <h3>
+
+
+<div>
+<h3>
+Abraham Keleta [Pycon 2019]<br>
+__________________________________
+</h3>
+<p> Pycon was a great learning experience. It was an opportunity to pick up on  leadership skills and an opportunity to take a peek on the newest technologies out there created specifically through the python language. </p>
+
+<p> 
+As a part of staff, the biggest responsibility we have is setting expectations and standards for the geniuses we lead. It provides a growing sense of certainty and confidence both for staff and geniuses when everyone is on the same page. And thinking back to this trip, I believe as staff, we could have done a better job asking the right questions about what we expect to accomplish at Cleveland. This would give an opportunity to clear up confusion and it would be a great team building opportunity. 
+
+</p>
+
+<p> 
+As for the technologies out there, many of the largest organizations utilize python and have demonstrated that the language is full of libraries to handle large applications of all sorts. It may be an opportunity for us to learn more about it and maybe integrate into our curriculum.  
+
+</p>
+<hr>
+</div>
+<div>
+<h3>
+
+
+
+
+
+
+
+
+
 Nyjel Todd [Pycon 2019]<br>
 __________________________________
 </h3>
